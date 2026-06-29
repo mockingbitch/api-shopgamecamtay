@@ -1,0 +1,5 @@
+/* Xếp lớp PrimeVue giữa base và utilities để class Tailwind ghi đè được component PrimeVue. */
+@layer theme, base, primevue, components, utilities;
+
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
