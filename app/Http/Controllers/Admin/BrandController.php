@@ -13,6 +13,7 @@ use Inertia\Response;
 
 class BrandController extends Controller
 {
+    // Test controller
     public function index(): Response
     {
         return Inertia::render('Admin/Brands/Index', [
